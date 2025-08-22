@@ -1,0 +1,43 @@
+---Favourite Commands---
+1.ls:-List Directory contents
+2.pwd:-Show current working directory
+3.cat:-Display fime content
+4.nano:-Edit text files
+5.zip:-Compress files
+
+---logbook---
+$ls
+$cd linux_project
+$touch profile.txt commands.txt log.txt
+$nano profile.txt
+$nano commands.txt
+$nano log.txt
+$mkdir test_dir
+$cd test_dir
+-------------------------------------
+Quote: "Keep learning,keep growing!"
+-------------------------------------
+----Profile----
+Name:Vedika Patil
+Roll no:2264
+A.P:Islampur
+----Profile----
+Name:Vedika Patil
+Roll no:2264
+A.P:Islampur
+---Favourite Commands---
+1.ls:-List Directory contents
+2.pwd:-Show current working directory
+3.cat:-Display fime content
+4.nano:-Edit text files
+5.zip:-Compress files
+
+---logbook---
+$ls
+$cd linux_project
+$touch profile.txt commands.txt log.txt
+$nano profile.txt
+$nano commands.txt
+$nano log.txt
+$mkdir test_dir
+$cd test_dir
